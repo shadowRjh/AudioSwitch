@@ -1,0 +1,26 @@
+# 统一换行符：仓库内文本统一用 LF，检出时按平台自动转换。
+* text=auto eol=lf
+
+# Windows PowerShell 5.1 读带 BOM 的脚本最稳；.ps1 一律 CRLF，
+# 若用编辑器重新保存请保留 UTF-8 BOM。
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 源码与文档明确按文本处理
+*.py text eol=lf
+*.pyw text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+
+# 二进制资源不做换行转换
+*.ico binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.exe binary
+*.dll binary

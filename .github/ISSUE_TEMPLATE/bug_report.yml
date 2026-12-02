@@ -1,0 +1,71 @@
+name: Bug 报告
+description: 报告一个可复现的问题（热键失效、切换异常、托盘/界面问题等）
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先看 README 的「常见问题」，热键被占用、管理员窗口收不到热键、
+        窗口找不到等问题通常有现成答案。
+
+        为便于定位，请尽量填全下面的信息，尤其是日志片段。
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows 版本
+      description: 设置 → 系统 → 关于 里的版本号
+      placeholder: 例如 Windows 11 23H2 (22631.4169) / Windows 10 22H2 (19045.4894)
+    validations:
+      required: true
+
+  - type: input
+    id: python-version
+    attributes:
+      label: Python 版本
+      description: 在命令行运行 `python --version` 的结果
+      placeholder: 例如 3.12.9
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请按顺序写清每一步操作
+      placeholder: |
+        1. 双击桌面快捷方式启动
+        2. 按 Ctrl+Alt+O 循环切换输出设备
+        3. 观察到 ...
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      placeholder: 我认为应该发生什么
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      description: 实际发生了什么（可附截图，直接拖进输入框即可）
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志与配置
+      description: |
+        日志：`%APPDATA%\AudioSwitch\audioswitch.log`
+        配置：`%APPDATA%\AudioSwitch\config.json`
+
+        把日志最后 30 行左右粘贴到这里（配置里如果有个人设备名，可以自行删掉）。
+      render: text
+    validations:
+      required: false

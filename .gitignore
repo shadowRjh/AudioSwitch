@@ -1,0 +1,43 @@
+## ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+.tox/
+
+## ---- 本程序运行/测试产生的文件 ----
+# 测试时重定向的假 APPDATA，避免污染真实配置
+tests/_appdata/
+tests/_appdata_shots/
+# 本机验收截图（真实设备/桌面环境产物，不入库）
+tests/*_preview*.png
+tests/app_from_shortcut.png
+tests/app_preview*.png
+tests/install_check.png
+# 图标多尺寸预览 / 风格候选（开发辅助产物）
+assets/icon-preview.png
+assets/icon-candidate*.png
+assets/icon-candidates.png
+# 运行日志
+*.log
+
+## ---- 编辑器 / 操作系统 ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,5 @@
+# 开发/测试依赖（运行程序本身不需要）
+-r requirements.txt
+
+# 仅用于生成托盘图标与验收截图相关的辅助脚本（tools/make_icon.py 等）
+Pillow>=10
