@@ -5,12 +5,17 @@
 <p align="center"><img src="assets/audioswitch.png" width="128" alt="AudioSwitch 图标"></p>
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/shadowRjh/AudioSwitch?label=Release)](https://github.com/shadowRjh/AudioSwitch/releases)
+[![Stars](https://img.shields.io/github/stars/shadowRjh/AudioSwitch?style=social)](https://github.com/shadowRjh/AudioSwitch/stargazers)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB.svg)
 ![Runtime dependency](https://img.shields.io/badge/Runtime%20dependency-comtypes-4C8DFF.svg)
 
 > 一个常驻系统托盘的 Windows 小工具：用**全局热键**或**鼠标点两下**，随时切换默认播放 / 录音设备，
 > 不用再翻「设置 → 系统 → 声音」。
+
+> **仓库**：[github.com/shadowRjh/AudioSwitch](https://github.com/shadowRjh/AudioSwitch)
+> ｜ 下载：[Releases](https://github.com/shadowRjh/AudioSwitch/releases) ｜ 觉得好用点个 ⭐
 
 ![主界面](docs/images/main.png)
 
@@ -71,6 +76,17 @@ pythonw AudioSwitch.pyw
 ---
 
 ## 安装
+
+### 方式零：下载 Release（最省事）
+
+到 [Releases](https://github.com/shadowRjh/AudioSwitch/releases) 下载最新 `AudioSwitch-v1.1.0.zip`，
+解压到任意目录即可；或直接用 git 拉取源码：
+
+```powershell
+git clone https://github.com/shadowRjh/AudioSwitch.git
+cd AudioSwitch
+python -m pip install -r requirements.txt
+```
 
 ### 方式一：桌面快捷方式（推荐）
 

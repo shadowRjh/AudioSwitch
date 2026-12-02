@@ -5,6 +5,8 @@
 <p align="center"><img src="assets/audioswitch.png" width="128" alt="AudioSwitch icon"></p>
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/shadowRjh/AudioSwitch?label=Release)](https://github.com/shadowRjh/AudioSwitch/releases)
+[![Stars](https://img.shields.io/github/stars/shadowRjh/AudioSwitch?style=social)](https://github.com/shadowRjh/AudioSwitch/stargazers)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB.svg)
 ![Runtime dependency](https://img.shields.io/badge/Runtime%20dependency-comtypes-4C8DFF.svg)
@@ -12,6 +14,9 @@
 > A small always-on-tray Windows utility that switches the default playback and recording
 > device from anywhere — with global hotkeys or two mouse clicks — instead of digging through
 > *Settings → System → Sound*.
+
+> **Repository**: [github.com/shadowRjh/AudioSwitch](https://github.com/shadowRjh/AudioSwitch)
+> ｜ [Releases](https://github.com/shadowRjh/AudioSwitch/releases) ｜ a ⭐ is appreciated
 
 ![Main window](docs/images/main.png)
 
@@ -77,6 +82,18 @@ and global hotkeys keep working.
 ---
 
 ## Installation
+
+### Option 0: download a release (easiest)
+
+Grab the latest `AudioSwitch-v1.1.0.zip` from
+[Releases](https://github.com/shadowRjh/AudioSwitch/releases) and unzip it anywhere.
+Or clone the source:
+
+```powershell
+git clone https://github.com/shadowRjh/AudioSwitch.git
+cd AudioSwitch
+python -m pip install -r requirements.txt
+```
 
 ### Option 1: desktop shortcut (recommended)
 
