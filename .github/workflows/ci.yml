@@ -1,0 +1,45 @@
+# CI：只跑不依赖真实声卡 / 桌面的检查。
+#
+# 设备枚举、真实切换、热键注册、托盘、GUI 等测试必须在真实 Windows 桌面会话里
+# 用真实音频设备运行，因此不放进 CI（见 README「开发与测试」）。
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  headless-checks:
+    name: Headless checks (Windows / Python 3.12)
+    runs-on: windows-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runtime dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Byte-compile all Python sources
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem -Path . -Recurse -File |
+            Where-Object { $_.Extension -eq '.py' -or $_.Extension -eq '.pyw' }
+          if (-not $files) { throw '没有找到任何 .py / .pyw 源文件' }
+          python -m py_compile $files.FullName
+          Write-Host ("已字节编译 " + $files.Count + " 个源文件")
+
+      - name: Run headless smoke tests
+        run: python tests/test_smoke_headless.py
